@@ -1,8 +1,6 @@
 # Outback Nursery Site Redesign
-***
 
 ## Business goals
-***
 * lorem ipsum
 * lorem ipsum
 * lorem ipsum
